@@ -34,7 +34,6 @@ Currently, I am learning and experimenting with Machine Learning concepts throug
 ### Databases
 - MySQL
 - SQL Server
-- SQL
 
 ### Artificial Intelligence & Machine Learning
 - Machine Learning Algorithms
